@@ -1,6 +1,6 @@
 # SimplySupplements Backend
 
-C# .NET 8 REST API backend for the [SimplySupplements](https://github.com/Norby257/SimplySupplements) accessibility-focused e-commerce platform.
+Python FastAPI backend for the [SimplySupplements](https://github.com/Norby257/SimplySupplements) accessibility-focused e-commerce platform.
 
 ---
 
@@ -9,7 +9,7 @@ C# .NET 8 REST API backend for the [SimplySupplements](https://github.com/Norby2
 | Layer                  | Technology     |
 | ---------------------- | -------------- |
 | Runtime                | .NET 8         |
-| Language               | C#             |
+| Language               | Python         |
 | Database               | PostgreSQL     |
 | Caching                | Redis          |
 | Messaging              | Apache Kafka   |
@@ -24,7 +24,7 @@ C# .NET 8 REST API backend for the [SimplySupplements](https://github.com/Norby2
 
 The backend follows a **event-driven, service-oriented architecture** designed to handle high-throughput supplement inventory and order operations (100K+ events).
 
-- **REST API layer** — .NET 8 Web API handling HTTP requests from the Next.js frontend
+- **REST API layer** — Python FastAPI handling HTTP requests from the Vite and React frontend
 - **PostgreSQL** — Primary relational store for products, users, and orders
 - **Redis** — Caching layer for frequently accessed data (e.g., product catalog, sessions)
 - **Kafka** — Message bus for decoupled event streaming between services (supplement updates, order processing)
@@ -65,25 +65,11 @@ The backend follows a **event-driven, service-oriented architecture** designed t
    docker-compose up -d
    ```
 
-4. **Run database migrations**
-
-   ```bash
-   dotnet ef database update
-   ```
-
-5. **Start the API**
-
-   ```bash
-   dotnet run
-   ```
-
-   The API will be available at `http://localhost:5000`.
-
 ---
 
 ## Related Repository
 
-- **Frontend**: [SimplySupplements (Next.js/React)](https://github.com/Norby257/SimplySupplements) — Accessibility-first frontend built with React 18, TypeScript, and Next.js 14.
+- **Frontend**: [SimplySupplements (Vite/React)](https://github.com/Norby257/SimplySupplements) — Accessibility-first frontend built with React 18, TypeScript, and Vite.
 
 ---
 
